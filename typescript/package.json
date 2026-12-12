@@ -1,0 +1,42 @@
+{
+  "name": "cli-example-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript CLI examples (Bad vs Good, raw ANSI vs libraries) illustrating common CLI pitfalls",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "colors:bad": "tsx src/colors/bad.ts",
+    "colors:good": "tsx src/colors/good.ts",
+    "colors:lib": "tsx src/colors/with-lib.ts",
+    "colors:palette": "tsx src/colors/palette.ts",
+    "emoji:bad": "tsx src/emoji/bad.ts",
+    "emoji:good": "tsx src/emoji/good.ts",
+    "progress:bad": "tsx src/progress/bad.ts",
+    "progress:good": "tsx src/progress/good.ts",
+    "progress:lib": "tsx src/progress/with-lib.ts",
+    "menu:bad": "tsx src/menu/bad.ts",
+    "menu:good": "tsx src/menu/good.ts",
+    "menu:lib": "tsx src/menu/with-lib.ts",
+    "streams:bad": "tsx src/streams/bad.ts",
+    "streams:good": "tsx src/streams/good.ts",
+    "cli:lib": "tsx src/cli/with-lib.ts",
+    "gifs": "sh -e -c 'cd .. && for tape in recordings/*.tape; do vhs \"$tape\"; done'"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "chalk": "^6.0.1",
+    "cli-progress": "^3.12.0",
+    "ora": "^10.0.0",
+    "yargs": "^18.2.1"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^26.6.12",
+    "@types/yargs": "^17.0.35",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
